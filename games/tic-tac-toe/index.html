@@ -9,9 +9,46 @@
 <body>
   <main>
     <h1>◯×ゲーム</h1>
-    <p id="status">◯ の番です</p>
+
+    <section class="settings" aria-label="対戦設定">
+      <label for="mode">あいて
+        <select id="mode">
+          <option value="cpu">CPU</option>
+          <option value="local">2人で対戦</option>
+        </select>
+      </label>
+      <label for="difficulty">つよさ
+        <select id="difficulty">
+          <option value="easy">よわい</option>
+          <option value="normal" selected>ふつう</option>
+          <option value="hard">つよい</option>
+        </select>
+      </label>
+      <label for="first">あなたのマーク
+        <select id="first">
+          <option value="◯" selected>◯(先手)</option>
+          <option value="×">×(後手)</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="status" role="status" aria-live="polite">◯ の番です</p>
     <div id="board"></div>
-    <button id="reset">リセット</button>
+
+    <div class="actions">
+      <button id="reset" type="button">もう一度</button>
+    </div>
+
+    <section id="stats" class="stats" aria-label="CPU 対戦の成績">
+      <h2>成績 <span>(CPU 対戦)</span></h2>
+      <dl>
+        <div><dt>勝ち</dt><dd id="stat-win">0</dd></div>
+        <div><dt>負け</dt><dd id="stat-loss">0</dd></div>
+        <div><dt>引き分け</dt><dd id="stat-draw">0</dd></div>
+      </dl>
+      <button id="reset-stats" type="button" class="ghost">成績をリセット</button>
+    </section>
+
     <p><a href="../../">← ポータルへ戻る</a></p>
   </main>
   <script type="module" src="/src/main.js"></script>
