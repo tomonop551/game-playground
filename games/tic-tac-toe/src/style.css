@@ -52,3 +52,76 @@ button {
 button:hover { background: #8aa4ff; }
 
 a { color: #6c8cff; text-decoration: none; font-size: 0.85rem; }
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  color: #8b93a7;
+}
+
+.settings label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  text-align: left;
+}
+
+.settings select {
+  padding: 0.4rem 0.5rem;
+  font-size: 0.9rem;
+  color: #e6e8ee;
+  background: #1a1e2a;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+
+.settings select:disabled { opacity: 0.45; }
+
+.actions { margin-bottom: 1.5rem; }
+
+.cell:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid #ffd166;
+  outline-offset: 2px;
+}
+
+.stats {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stats h2 {
+  font-size: 0.85rem;
+  font-weight: normal;
+  color: #8b93a7;
+  margin-bottom: 0.6rem;
+}
+
+.stats h2 span { font-size: 0.75rem; opacity: 0.8; }
+
+.stats dl {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.stats dt { font-size: 0.75rem; color: #8b93a7; }
+
+.stats dd { font-size: 1.25rem; font-weight: bold; color: #e6e8ee; }
+
+button.ghost {
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+  color: #8b93a7;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+button.ghost:hover { color: #e6e8ee; background: #1a1e2a; }
