@@ -27,6 +27,14 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      # ESLint による静的検査(mise.toml のタスクと同じ入口)
+      - name: Lint
+        run: mise run lint
+
+      # Prettier によるフォーマットチェック(mise.toml のタスクと同じ入口)
+      - name: Format check
+        run: mise run format:check
+
       # games workspace のロジックテスト(テストスクリプトを持つ package のみ実行)
       - name: Run tests
         run: pnpm test

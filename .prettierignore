@@ -1,0 +1,6 @@
+node_modules/
+dist/
+_site/
+portal/.astro/
+.svelte-kit/
+pnpm-lock.yaml
