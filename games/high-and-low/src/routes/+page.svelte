@@ -51,6 +51,11 @@
   }
 </script>
 
+<svelte:head>
+  <title>ハイ&amp;ロー | Game Playground</title>
+  <meta name="description" content="ハイ&amp;ロー — 次のカードが高いか低いかを連続で当てるゲーム" />
+</svelte:head>
+
 <main>
   <h1>High & Low</h1>
   <p class="message">{message}</p>
