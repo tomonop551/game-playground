@@ -22,7 +22,7 @@ jobs:
 
       # mise.toml に基づき node / pnpm をセットアップ
       - name: Install Node / pnpm (from mise.toml)
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
